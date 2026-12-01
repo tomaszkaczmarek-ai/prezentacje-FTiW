@@ -247,11 +247,11 @@ Kiedy: ocena pozycji w skali 1–5 (np. niedoważenie–przeważenie klas aktyw�
 Warianty:
 - **3 karty:** karty po 533 w rzędzie na całą szerokość, pod nimi legenda w jednym rzędzie i opis. Nazwa pozycji do ok. 20 znaków (1 linia).
 - **2 karty:** karty po 816, legenda i opis pod nimi. Nazwa pozycji do ok. 40 znaków.
-- **1 karta:** karta 816 po lewej, legenda (w kolumnie) i opis po prawej w kolumnie 816, oba wyśrodkowane w pionie względem siebie. Nazwa pozycji do ok. 40 znaków.
+- **1 karta** (np. alokacja w jednej klasie aktywów): karta na całą szerokość obszaru treści (1664), legenda i opis pod nią, jak w pozostałych wariantach. Nazwa pozycji do ok. 90 znaków.
 
 Nazwa pozycji zawsze w jednej linii; dłuższą skróć i wpisz do raportu. Więcej niż 7 pozycji w grupie lub więcej niż 3 grupy: podziel na dwa slajdy tylko za zgodą użytkownika (zasada nadrzędna 4), do tego czasu najbliższy wariant i wpis do raportu. Wysokość karty z 7 pozycjami ok. 463 px; blok z legendą i opisem ok. 600 px, więc trzymaj go od góry (y=304). Przy mniejszej liczbie pozycji stosuj regułę wyrównania w pionie (sekcja „Odstępy i obszar treści”). Limit 200 elementów na slajd: 3 karty po 7 pozycji to ok. 185 elementów, nie dodawaj elementów ozdobnych.
 
-Warianty 2 i 3 karty (obszar treści):
+Obszar treści (wszystkie warianty; karty mają `flex:1`, więc dzielą szerokość po równo):
 
 ```html
 <div style="position:absolute;left:128px;top:304px;width:1664px;height:616px;display:flex;flex-direction:column;justify-content:{center albo flex-start};gap:32px">
@@ -259,20 +259,6 @@ Warianty 2 i 3 karty (obszar treści):
 <div style="display:flex;flex-direction:column;gap:16px">
 <div style="display:flex;flex-direction:row;align-items:center;gap:32px">{POZYCJE LEGENDY}</div>
 {OPIS}
-</div>
-</div>
-```
-
-Wariant 1 karta (obszar treści):
-
-```html
-<div style="position:absolute;left:128px;top:304px;width:1664px;height:616px;display:flex;flex-direction:column;justify-content:{center albo flex-start};gap:32px">
-<div style="display:flex;flex-direction:row;align-items:center;gap:32px">
-<div style="width:816px;display:flex;flex-direction:row">{KARTA}</div>
-<div style="width:816px;display:flex;flex-direction:column;gap:24px">
-<div style="display:flex;flex-direction:column;gap:16px">{POZYCJE LEGENDY}</div>
-{OPIS}
-</div>
 </div>
 </div>
 ```
