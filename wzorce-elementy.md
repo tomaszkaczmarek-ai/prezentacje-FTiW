@@ -1,6 +1,6 @@
 # Wzorce: elementy (atomy i molekuły)
 
-meta/wersja: **2026-12-01.2**
+meta/wersja: **2026-12-01.3**
 
 Atomy i molekuły: ikony, punktor, odznaka, karta szklana, ramki zdjęć, karty, ściana logo, wiersze list i tabel. Tokeny są w pliku indeksu `prezentacje-v1.md`.
 
@@ -47,8 +47,8 @@ Najmniejsze elementy, z których składają się molekuły i układy.
 
 Jeden styl: linia 1,75, końce i łączenia zaokrąglone, bez wypełnienia, jeden kolor. Używaj wyłącznie ikon z poniższej listy, wybierając według znaczenia; nie rysuj i nie przenoś ikon ze źródła. Dwa warianty koloru: `limonka` (na ciemnych kartach i tle, kolor akcent/glowny) oraz `ciemne` (na limonkowym tle, kolor tekst/na-limonce). Domyślny rozmiar 64×64 px (wyjątek: łączniki cyklu 328×192, tylko w Diagramie cyklu); w wierszu listy 40×40, w wierszu tabeli 48×48 (inne rozmiary niedozwolone). Pliki SVG:
 
-- limonka: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/ikony/limonka/<plik>`
-- ciemne: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/ikony/ciemne/<plik>`
+- limonka: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/ikony/limonka/<plik>`
+- ciemne: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/ikony/ciemne/<plik>`
 
 Pobierz potrzebne pliki poleceniem w powłoce (np. `curl -sSLO <adres>`), wgraj do talii jako zasób i użyj zwróconego adresu `/_blob/…`. Jeśli pobranie się nie uda, zgłoś to w raporcie i zostaw w miejscu ikony puste miejsce 64×64.
 
@@ -214,9 +214,9 @@ Pojemność: w rzędzie po 3 (padding 40) pozycja ma 33 znaki w linii; w rzędzi
 
 Kiedy: lista partnerów, dystrybutorów lub towarzystw (do 20 logo). Pola: logo z biblioteki (poniżej), nadtytuł i tytuł nagłówka. Logo bierz z biblioteki, nie z pamięci; logo spoza biblioteki wgraj od użytkownika. Kolejność alfabetyczna, chyba że brief mówi inaczej. Pięć kafli w rzędzie, ostatni niepełny rząd wyśrodkowany. Kafel 307×112 (promień 14, tło tlo/kafelek-logo), odstęp 32. Logo jest wyśrodkowane w kaflu i ma własny rozmiar dobrany optycznie (tabela niżej), żeby wysokie logo (Allianz, VIG, Quercus, Franklin Templeton) nie wyglądały na małe obok szerokich. Rzędy: 1–5 logo 1 rząd, 6–10 dwa, 11–15 trzy, 16–20 cztery (wysokość 544). Więcej niż 20: zgłoś i zapytaj. Cała ściana jest blokiem w obszarze treści (sekcja „Odstępy i obszar treści”), wyśrodkowanym w pionie.
 
-Adres logo: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/logo-partnerow/{plik}.svg`. Pliki: allianz, blackrock, caspar, erste-tfi, esaliens, fidelity-international, franklin-templeton, generali-investments, ing, investors-tfi, ipopema, pzu-inwestycje, quercus, rockbridge, schroders, skarbiec, superfund, uniqa, vig-c-quadrat, caspar-asset-management-dark, caspar-asset-management-light, caspar-tfi-dark, caspar-tfi-light. Wersja „dark” (ciemne litery) jest na biały kafelek, wersja „light” (białe litery) na ciemne tło; na kafelku zawsze „dark”.
+Adres logo: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/logo-partnerow/{plik}.svg`. Pliki: allianz, blackrock, caspar, erste-tfi, esaliens, fidelity-international, franklin-templeton, generali-investments, ing, investors-tfi, ipopema, pzu-inwestycje, quercus, rockbridge, schroders, skarbiec, superfund, uniqa, vig-c-quadrat, caspar-asset-management-dark, caspar-asset-management-light, caspar-tfi-dark, caspar-tfi-light. Wersja „dark” (ciemne litery) jest na biały kafelek, wersja „light” (białe litery) na ciemne tło; na kafelku zawsze „dark”.
 
-Logo FTiW (stopka, okładka, zamknięcie, kafelek): `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/logo-ftiw/{plik}.svg`. Pliki: poziom-biale (na ciemne tło, stopka i okładka, proporcje 1152×85), poziom-kolor, pion-biale, pion-kolor (na białe tło lub kafelek). Gdy użytkownik nie wgrał własnego logo, użyj stąd.
+Logo FTiW (stopka, okładka, zamknięcie, kafelek): `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/logo-ftiw/{plik}.svg`. Pliki: poziom-biale (na ciemne tło, stopka i okładka, proporcje 1152×85), poziom-kolor, pion-biale, pion-kolor (na białe tło lub kafelek). Gdy użytkownik nie wgrał własnego logo, użyj stąd.
 
 ```html
 <div style="display:flex;flex-direction:row;justify-content:center;gap:32px">{KAFLE}</div>
@@ -277,6 +277,28 @@ Kiedy: między dwiema kartami wyśrodkowanymi (zależność). Linia 3×48.
 
 Kolumnę schematu układaj jako `display:flex;flex-direction:column;align-items:center;width:728px`: karta, łącznik, karta.
 
+### Mockup platformy
+
+Kiedy: zrzuty ekranu platformy pokazane na urządzeniu (telefon, laptop), z wyciętymi okienkami interfejsu i etykietami korzyści. Mockup to gotowa grafika z pliku projektowego (strona „Mockupy”, sekcja „Wzorzec – Mockup platformy”, ramki „Mockup / N … – na {tło}”, mockupy 1–5), eksportowana jako PNG 2x z przezroczystością. Na slajdzie wstawiasz ją jak grafikę w układach „Opis i grafika” lub „Grafiki z podpisem”, bez ramki, tła i przycinania. Mockupu nie składasz w HTML.
+
+**Wersje kolorystyczne (zasada główna).** Każdy mockup istnieje w trzech wersjach. Wersję wybierasz według tła, na którym leży mockup:
+
+| Wersja | Kiedy | Koło pod urządzeniem | Cień elementów |
+|---|---|---|---|
+| na jasne tło | tło białe lub złamana biel | akcent/glowny, krycie 18 % | #112E17, krycie 12 %, rozmycie 4, przesunięcie 1 w dół |
+| na zielone tło | tło ciemnozielone (tlo/tresc, tlo/okladka) | #284833, pełne, bez przezroczystości | #0A1F0F, krycie 35 %, rozmycie 6, przesunięcie 2 w dół |
+| na inne tło | każde inne tło (dowolny kolor, zdjęcie) | #284833, pełne, bez przezroczystości | #000000, krycie 18 %, rozmycie 6, przesunięcie 2 w dół |
+
+Cień jest efektem samego elementu (urządzenia, okienka, etykiety) i tylko odcina go od tła: mały promień, bez osobnego obiektu graficznego. Ramka mockupu nie ma tła ani wypełnienia. Poza kołem, urządzeniem, wyciętymi okienkami i etykietami korzyści w mockupie nie ma innych elementów.
+
+**Budowa (wymiary w ramce 1200×880, na slajdzie skala ok. 0,7):**
+- Koło: za urządzeniem, wyśrodkowane względem kompozycji, tak duże, żeby każdy element (urządzenie, okienko, etykieta) choć trochę na nie zachodził. Żaden element nie wisi w powietrzu obok koła. Orientacyjnie średnica 620 przy samym telefonie, 800 przy laptopie z telefonem.
+- Telefon: obudowa #1D1D1B, promień 48, margines obudowy wokół ekranu 10, ekran promień 39.
+- Wycięte okienko interfejsu: biała karta, promień 20, margines wewnętrzny 20–24 wokół wycinka ekranu (wycinek promień 4). Wycinek pokazuje jeden fragment (wycena z przyciskiem, karta funduszu, wykres), bez danych osobowych; dane testowe oznaczasz w podpisie lub źródle.
+- Etykieta korzyści: biała pigułka (promień pełny), wysokość 46, wypełnienie 13 góra/dół i 20 lewo/prawo, odstęp 10; kropka 10×10 w kolorze #C0D436 lub #447B3A; tekst 16 px, waga 600, kolor #595246. Hasło korzyści do ok. 35 znaków, najwyżej 2–3 etykiety na mockup, ułożone przy elemencie, którego dotyczą.
+
+Kolory #447B3A, #595246 i #1D1D1B występują tylko wewnątrz grafiki mockupu, nie w HTML slajdu.
+
 ---
 
-KONIEC PLIKU (meta/wersja 2026-12-01.2)
+KONIEC PLIKU (meta/wersja 2026-12-01.3)
