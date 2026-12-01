@@ -1,6 +1,6 @@
 # Wzorce: elementy (atomy i molekuły)
 
-meta/wersja: **2026-11-17.3**
+meta/wersja: **2026-12-01.1**
 
 Atomy i molekuły: ikony, punktor, odznaka, karta szklana, ramki zdjęć, karty, ściana logo, wiersze list i tabel. Tokeny są w pliku indeksu `prezentacje-v1.md`.
 
@@ -222,7 +222,7 @@ Logo FTiW (stopka, okładka, zamknięcie, kafelek): `https://raw.githubuserconte
 <div style="display:flex;flex-direction:row;justify-content:center;gap:32px">{KAFLE}</div>
 ```
 
-Rozmiar logo w kaflu (szerokość × wysokość w px, proporcje pliku zachowane): allianz 140×88, blackrock 267×43, caspar-asset-management-dark 191×70, caspar-tfi-dark 191×70, erste-tfi 188×71, esaliens 267×48, fidelity-international 205×65, franklin-templeton 165×81, generali-investments 243×55, ing 226×59, investors-tfi 215×62, ipopema 241×55, pzu-inwestycje 189×70, quercus 165×81, rockbridge 239×56, schroders 262×51, skarbiec 257×52, superfund 209×64, uniqa 225×59, vig-c-quadrat 89×88. Wersje „dark” i „light” Caspar mają ten sam rozmiar; stary plik caspar.svg nie jest używany na ścianie. Logo spoza biblioteki: proporcje p = szerokość/wysokość pliku, wysokość h = min(88; pierwiastek z (13350 / p)), szerokość w = h × p; gdy w > 267, przyjmij w = 267 i h = 267 / p. Pliki w bibliotece mają przycięte marginesy do zawartości (viewBox), więc rozmiar nie zawiera pustego pola.
+Rozmiar logo w kaflu (szerokość × wysokość w px, proporcje pliku zachowane): allianz 140×88, blackrock 267×43, caspar-asset-management-dark 191×70, caspar-tfi-dark 191×70, erste-tfi 188×71, esaliens 267×48, fidelity-international 205×65, franklin-templeton 168×79, generali-investments 243×55, ing 226×59, investors-tfi 215×62, ipopema 241×55, pzu-inwestycje 189×70, quercus 165×81, rockbridge 239×56, schroders 262×51, skarbiec 257×52, superfund 209×64, uniqa 225×59, vig-c-quadrat 89×88. Wersje „dark” i „light” Caspar mają ten sam rozmiar; stary plik caspar.svg nie jest używany na ścianie. Logo spoza biblioteki: proporcje p = szerokość/wysokość pliku, wysokość h = min(88; pierwiastek z (13350 / p)), szerokość w = h × p; gdy w > 267, przyjmij w = 267 i h = 267 / p. Pliki w bibliotece mają przycięte marginesy do zawartości (viewBox), więc rozmiar nie zawiera pustego pola.
 
 Kafel (szerokość i wysokość logo z tabeli):
 
@@ -279,4 +279,4 @@ Kolumnę schematu układaj jako `display:flex;flex-direction:column;align-items:
 
 ---
 
-KONIEC PLIKU (meta/wersja 2026-11-17.3)
+KONIEC PLIKU (meta/wersja 2026-12-01.1)
