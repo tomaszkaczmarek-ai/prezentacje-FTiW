@@ -1,6 +1,6 @@
 # Wzorce: elementy (atomy i molekuły)
 
-meta/wersja: **2026-12-01.2**
+meta/wersja: **2026-12-01.3**
 
 Atomy i molekuły: ikony, punktor, odznaka, karta szklana, ramki zdjęć, karty, ściana logo, wiersze list i tabel. Tokeny są w pliku indeksu `prezentacje-v1.md`.
 
@@ -277,6 +277,28 @@ Kiedy: między dwiema kartami wyśrodkowanymi (zależność). Linia 3×48.
 
 Kolumnę schematu układaj jako `display:flex;flex-direction:column;align-items:center;width:728px`: karta, łącznik, karta.
 
+### Mockup platformy
+
+Kiedy: zrzuty ekranu platformy pokazane na urządzeniu (telefon, laptop), z wyciętymi okienkami interfejsu i etykietami korzyści. Mockup to gotowa grafika z pliku projektowego (strona „Mockupy”, ramki „Mockup / N … – na {tło}”), eksportowana jako PNG 2x z przezroczystością. Na slajdzie wstawiasz ją jak grafikę w układach „Opis i grafika” lub „Grafiki z podpisem”, bez ramki, tła i przycinania. Mockupu nie składasz w HTML.
+
+**Wersje kolorystyczne (zasada główna).** Każdy mockup istnieje w trzech wersjach. Wersję wybierasz według tła, na którym leży mockup:
+
+| Wersja | Kiedy | Koło pod urządzeniem | Cień elementów |
+|---|---|---|---|
+| na jasne tło | tło białe lub złamana biel | akcent/glowny, krycie 18 % | #112E17, krycie 12 %, rozmycie 4, przesunięcie 1 w dół |
+| na zielone tło | tło ciemnozielone (tlo/tresc, tlo/okladka) | #F7FCF6, krycie 7 % | #0A1F0F, krycie 35 %, rozmycie 6, przesunięcie 2 w dół |
+| na inne tło | każde inne tło (dowolny kolor, zdjęcie) | #284833, pełne, bez przezroczystości | #000000, krycie 18 %, rozmycie 6, przesunięcie 2 w dół |
+
+Cień jest efektem samego elementu (urządzenia, okienka, etykiety) i tylko odcina go od tła: mały promień, bez osobnego obiektu graficznego. Ramka mockupu nie ma tła ani wypełnienia. Poza kołem, urządzeniem, wyciętymi okienkami i etykietami korzyści w mockupie nie ma innych elementów.
+
+**Budowa (wymiary w ramce 1200×880, na slajdzie skala ok. 0,7):**
+- Koło: za urządzeniem, wyśrodkowane względem kompozycji, tak duże, żeby każdy element (urządzenie, okienko, etykieta) choć trochę na nie zachodził. Żaden element nie wisi w powietrzu obok koła. Orientacyjnie średnica 620 przy samym telefonie, 800 przy laptopie z telefonem.
+- Telefon: obudowa #1D1D1B, promień 48, margines obudowy wokół ekranu 10, ekran promień 39.
+- Wycięte okienko interfejsu: biała karta, promień 20, margines wewnętrzny 20–24 wokół wycinka ekranu (wycinek promień 4). Wycinek pokazuje jeden fragment (wycena z przyciskiem, karta funduszu, wykres), bez danych osobowych; dane testowe oznaczasz w podpisie lub źródle.
+- Etykieta korzyści: biała pigułka (promień pełny), wysokość 46, wypełnienie 13 góra/dół i 20 lewo/prawo, odstęp 10; kropka 10×10 w kolorze #C0D436 lub #447B3A; tekst 16 px, waga 600, kolor #595246. Hasło korzyści do ok. 35 znaków, najwyżej 2–3 etykiety na mockup, ułożone przy elemencie, którego dotyczą.
+
+Kolory #447B3A, #595246 i #1D1D1B występują tylko wewnątrz grafiki mockupu, nie w HTML slajdu.
+
 ---
 
-KONIEC PLIKU (meta/wersja 2026-12-01.2)
+KONIEC PLIKU (meta/wersja 2026-12-01.3)
