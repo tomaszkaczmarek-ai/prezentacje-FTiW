@@ -47,8 +47,8 @@ Najmniejsze elementy, z których składają się molekuły i układy.
 
 Jeden styl: linia 1,75, końce i łączenia zaokrąglone, bez wypełnienia, jeden kolor. Używaj wyłącznie ikon z poniższej listy, wybierając według znaczenia; nie rysuj i nie przenoś ikon ze źródła. Dwa warianty koloru: `limonka` (na ciemnych kartach i tle, kolor akcent/glowny) oraz `ciemne` (na limonkowym tle, kolor tekst/na-limonce). Domyślny rozmiar 64×64 px (wyjątek: łączniki cyklu 328×192, tylko w Diagramie cyklu); w wierszu listy 40×40, w wierszu tabeli 48×48 (inne rozmiary niedozwolone). Pliki SVG:
 
-- limonka: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/ikony/limonka/<plik>`
-- ciemne: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/ikony/ciemne/<plik>`
+- limonka: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/ikony/limonka/<plik>`
+- ciemne: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/ikony/ciemne/<plik>`
 
 Pobierz potrzebne pliki poleceniem w powłoce (np. `curl -sSLO <adres>`), wgraj do talii jako zasób i użyj zwróconego adresu `/_blob/…`. Jeśli pobranie się nie uda, zgłoś to w raporcie i zostaw w miejscu ikony puste miejsce 64×64.
 
@@ -214,9 +214,9 @@ Pojemność: w rzędzie po 3 (padding 40) pozycja ma 33 znaki w linii; w rzędzi
 
 Kiedy: lista partnerów, dystrybutorów lub towarzystw (do 20 logo). Pola: logo z biblioteki (poniżej), nadtytuł i tytuł nagłówka. Logo bierz z biblioteki, nie z pamięci; logo spoza biblioteki wgraj od użytkownika. Kolejność alfabetyczna, chyba że brief mówi inaczej. Pięć kafli w rzędzie, ostatni niepełny rząd wyśrodkowany. Kafel 307×112 (promień 14, tło tlo/kafelek-logo), odstęp 32. Logo jest wyśrodkowane w kaflu i ma własny rozmiar dobrany optycznie (tabela niżej), żeby wysokie logo (Allianz, VIG, Quercus, Franklin Templeton) nie wyglądały na małe obok szerokich. Rzędy: 1–5 logo 1 rząd, 6–10 dwa, 11–15 trzy, 16–20 cztery (wysokość 544). Więcej niż 20: zgłoś i zapytaj. Cała ściana jest blokiem w obszarze treści (sekcja „Odstępy i obszar treści”), wyśrodkowanym w pionie.
 
-Adres logo: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/logo-partnerow/{plik}.svg`. Pliki: allianz, blackrock, caspar, erste-tfi, esaliens, fidelity-international, franklin-templeton, generali-investments, ing, investors-tfi, ipopema, pzu-inwestycje, quercus, rockbridge, schroders, skarbiec, superfund, uniqa, vig-c-quadrat, caspar-asset-management-dark, caspar-asset-management-light, caspar-tfi-dark, caspar-tfi-light. Wersja „dark” (ciemne litery) jest na biały kafelek, wersja „light” (białe litery) na ciemne tło; na kafelku zawsze „dark”.
+Adres logo: `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/logo-partnerow/{plik}.svg`. Pliki: allianz, blackrock, caspar, erste-tfi, esaliens, fidelity-international, franklin-templeton, generali-investments, ing, investors-tfi, ipopema, pzu-inwestycje, quercus, rockbridge, schroders, skarbiec, superfund, uniqa, vig-c-quadrat, caspar-asset-management-dark, caspar-asset-management-light, caspar-tfi-dark, caspar-tfi-light. Wersja „dark” (ciemne litery) jest na biały kafelek, wersja „light” (białe litery) na ciemne tło; na kafelku zawsze „dark”.
 
-Logo FTiW (stopka, okładka, zamknięcie, kafelek): `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/logo-ftiw/{plik}.svg`. Pliki: poziom-biale (na ciemne tło, stopka i okładka, proporcje 1152×85), poziom-kolor, pion-biale, pion-kolor (na białe tło lub kafelek). Gdy użytkownik nie wgrał własnego logo, użyj stąd.
+Logo FTiW (stopka, okładka, zamknięcie, kafelek): `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/logo-ftiw/{plik}.svg`. Pliki: poziom-biale (na ciemne tło, stopka i okładka, proporcje 1152×85), poziom-kolor, pion-biale, pion-kolor (na białe tło lub kafelek). Gdy użytkownik nie wgrał własnego logo, użyj stąd.
 
 ```html
 <div style="display:flex;flex-direction:row;justify-content:center;gap:32px">{KAFLE}</div>
