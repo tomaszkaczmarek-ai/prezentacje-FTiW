@@ -1,8 +1,8 @@
 # Design system prezentacji
 
-meta/wersja: **2026-11-17.3**
+meta/wersja: **2026-12-01.1**
 
-meta/zmiana: Nowa sekcja „Raport końcowy” (odpowiedź po generowaniu: decyzje podjęte za użytkownika, tylko slajdy do poprawy, zdanie o pozostałych; bez konspektu i bez ocen „ok”). Wcześniej: Nowa sekcja „Ocena z perspektywy klienta” (po budowie, tylko dla slajdów wątpliwych: co mówi slajd, czy jest zrozumiały bez sąsiednich, jakie pytanie zada klient; wynik w raporcie). Nowa sekcja „Konspekt” (przed budową, tylko przy dzieleniu treści lub ogólnym briefie: tytuł i opis ok. 300 znaków na slajd, zatwierdzenie, rozbieżności w raporcie); akapit wprowadzający bez boxu. Wcześniej: Ściana logo: rozmiar logo dobierany optycznie (tabela w wzorcu, wysokie logo większe), przycięte marginesy w SVG Superfund i PZU. Wcześniej: Do biblioteki dodane logo Caspar (Asset Management i TFI, wersje dark i light) oraz folder logo-ftiw (logo FTiW poziome i pionowe, kolorowe i białe). Wcześniej: Z uwag w Figmie: liczby białe, Box Tekst z etykietą zwykłymi literami i wyrównanymi akapitami, Box z logo wyśrodkowany, Pasek wskaźników z liczbami na jednej linii, wzorzec Zamknięcie, reguły wyrównania do prawej i odstępów. Wcześniej: Przekładka z równą ciemną warstwą na zdjęciu (tlo/przekladka). Niepełny ostatni rząd boxów o tej samej szerokości i wyśrodkowany; Rząd z „+” bez opisów w źródle zostaje z małymi kartami. Wcześniej: Box z logo, Box Liczba szeroki (zamiast pasa przy jednej liczbie), Sekcje w dwóch kolumnach (rola Tekst opisowy), wyśrodkowany tekst w kartach diagramu cyklu, wykres jako obraz skalowany do obszaru. Wcześniej: Nowe wzorce: Diagram cyklu, Opis i grafika, Grafiki z podpisem (role Cykl, Opis i grafika, Grafiki z podpisem), cztery ikony strzałek. Przebudowa na system: zasady nadrzędne, katalog ról slajdów, procedura decyzyjna, pytania do użytkownika z opisem skutków, lista potrzebnych wzorców. Plik wzorców rozbity na trzy pliki (szkielet, układy, elementy). Wcześniej (2026-11-04.15): szablony odporne na model pudełkowy, rząd z operatorem „+”, ściana logo, przekładka, molekuły, szerokie boxy. Punkt powrotu: gałąź punkt-powrotu-2026-11-04-15.
+meta/zmiana: Nowy wzorzec „Układ: Macierz alokacji” (rola Macierz ocen: 1–3 karty, do 7 pozycji w karcie, ocena w skali 1–5 jako jedna kolorowa kropka w rzędzie pięciu, legenda i opis pod kartami; przy jednej karcie legenda i opis po prawej). Nowe role kolorów skala/1–skala/5 i linia/kropka-pusta, jedyny wyjątek od zamkniętej palety, tylko w kropkach skali. Wcześniej: Nowa sekcja „Raport końcowy” (odpowiedź po generowaniu: decyzje podjęte za użytkownika, tylko slajdy do poprawy, zdanie o pozostałych; bez konspektu i bez ocen „ok”). Wcześniej: Nowa sekcja „Ocena z perspektywy klienta” (po budowie, tylko dla slajdów wątpliwych: co mówi slajd, czy jest zrozumiały bez sąsiednich, jakie pytanie zada klient; wynik w raporcie). Nowa sekcja „Konspekt” (przed budową, tylko przy dzieleniu treści lub ogólnym briefie: tytuł i opis ok. 300 znaków na slajd, zatwierdzenie, rozbieżności w raporcie); akapit wprowadzający bez boxu. Wcześniej: Ściana logo: rozmiar logo dobierany optycznie (tabela w wzorcu, wysokie logo większe), przycięte marginesy w SVG Superfund i PZU. Wcześniej: Do biblioteki dodane logo Caspar (Asset Management i TFI, wersje dark i light) oraz folder logo-ftiw (logo FTiW poziome i pionowe, kolorowe i białe). Wcześniej: Z uwag w Figmie: liczby białe, Box Tekst z etykietą zwykłymi literami i wyrównanymi akapitami, Box z logo wyśrodkowany, Pasek wskaźników z liczbami na jednej linii, wzorzec Zamknięcie, reguły wyrównania do prawej i odstępów. Wcześniej: Przekładka z równą ciemną warstwą na zdjęciu (tlo/przekladka). Niepełny ostatni rząd boxów o tej samej szerokości i wyśrodkowany; Rząd z „+” bez opisów w źródle zostaje z małymi kartami. Wcześniej: Box z logo, Box Liczba szeroki (zamiast pasa przy jednej liczbie), Sekcje w dwóch kolumnach (rola Tekst opisowy), wyśrodkowany tekst w kartach diagramu cyklu, wykres jako obraz skalowany do obszaru. Wcześniej: Nowe wzorce: Diagram cyklu, Opis i grafika, Grafiki z podpisem (role Cykl, Opis i grafika, Grafiki z podpisem), cztery ikony strzałek. Przebudowa na system: zasady nadrzędne, katalog ról slajdów, procedura decyzyjna, pytania do użytkownika z opisem skutków, lista potrzebnych wzorców. Plik wzorców rozbity na trzy pliki (szkielet, układy, elementy). Wcześniej (2026-11-04.15): szablony odporne na model pudełkowy, rząd z operatorem „+”, ściana logo, przekładka, molekuły, szerokie boxy. Punkt powrotu: gałąź punkt-powrotu-2026-11-04-15.
 
 Ten plik jest indeksem i jedynym źródłem zasad oraz tokenów wyglądu (kolory, wymiary, typografia, odstępy). Szablony HTML wzorców są w trzech plikach z sekcji „Pliki wzorców”. Wartości przepisuj dosłownie, niczego nie zaokrąglaj i nie dopisuj.
 
@@ -38,6 +38,7 @@ Każdy slajd źródła klasyfikujesz do jednej roli według sygnałów (liczba i
 | Opis i lista z ikonami | akapit opisu i 2–5 faktów jednozdaniowych z ikonami | Wiersz listy z ikoną + Sekcja tekstowa (lub Karta wyśrodkowana obok) | elementy |
 | Zamknięcie | ostatni slajd: hasło, adres www, kontakt, logo | Zamknięcie | szkielet, elementy |
 | Ściana logo | 6 lub więcej logo bez długich opisów | Ściana logo partnerów | elementy |
+| Macierz ocen | lista pozycji (klasy aktywów, regiony, sektory) z oceną w skali 1–5 lub od „niedoważaj” do „przeważaj”, zwykle w 1–3 grupach; często legenda skali | Układ: Macierz alokacji | uklady |
 
 Role bez wzorca: patrz „Potrzebne wzorce”.
 
@@ -85,7 +86,7 @@ Pobierz je w kolejności potrzeby (pierwszy zawsze), każdy z kontrolą znacznik
 
 - `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/wzorce-szkielet.md`: rama slajdu treści, nagłówek, stopka, źródło w stopce, stopka z pasem, okładka, przekładka. Potrzebny w każdej prezentacji.
 - `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/wzorce-elementy.md`: atomy (ikony, punktor, „+”, odznaka, karta szklana, ramka zdjęcia), kafelek logo, QR, sekcja tekstowa, portret, molekuły (karta osoby, ikona z opisem, box z logo, kolumna z ikoną i listą, ściana logo, wiersze, karta wyśrodkowana, łącznik).
-- `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/wzorce-uklady.md`: boxy danych (Liczba, Liczba szeroki, Tekst, Wyliczenie, Wykres, szerokie), tabele, pasek wskaźników, układy: Opis funduszu, Diagram cyklu, Opis i grafika, Grafiki z podpisem, Sekcje w dwóch kolumnach.
+- `https://raw.githubusercontent.com/tomaszkaczmarek-ai/ds-assets/main/wzorce-uklady.md`: boxy danych (Liczba, Liczba szeroki, Tekst, Wyliczenie, Wykres, szerokie), tabele, pasek wskaźników, układy: Opis funduszu, Diagram cyklu, Opis i grafika, Grafiki z podpisem, Sekcje w dwóch kolumnach, Macierz alokacji.
 
 Pobieraj tylko te pliki, których wymagają role użyte w prezentacji (kolumna „Pliki” w tabeli ról). Ikony i logo partnerów: adresy w pliku elementów (foldery `ikony/` i `logo-partnerow/`).
 
@@ -123,6 +124,14 @@ W szablonach zastępuj `[[rola]]` wartością z tabeli. `[[rola@0]]` to ten sam 
 | linia/ramka-okladki | rgba(192,212,54,0.55) | ramka okładki |
 | tlo/pasek-wskaznikow | rgba(17,46,23,0.75) | pas wskaźników na całą szerokość slajdu (to samo co tlo/kolumna-funduszu) |
 | tlo/stopka-pas | #112E17 | ciemny pas stopki |
+| skala/1 | #E04F3A | ocena 1 (najniższa), tylko kropka skali |
+| skala/2 | #EC6608 | ocena 2, tylko kropka skali |
+| skala/3 | #F2C230 | ocena 3 (neutralna), tylko kropka skali |
+| skala/4 | #C0D436 | ocena 4, tylko kropka skali |
+| skala/5 | #4FBF6A | ocena 5 (najwyższa), tylko kropka skali |
+| linia/kropka-pusta | rgba(247,252,246,0.20) | pusta kropka skali (pozycje bez oceny) |
+
+Role skala/1–skala/5 to jedyny wyjątek od zamkniętej palety: używaj ich wyłącznie w kropkach skali i w legendzie układu „Macierz alokacji”, nigdy w tekście, tłach ani liniach. Ocena jest czytelna także bez koloru, bo wynika z położenia kropki w rzędzie.
 
 ## Wymiary (px)
 
@@ -218,4 +227,4 @@ W Claude Slides `width` i `height` obejmują padding i ramkę (potwierdzone na w
 
 ---
 
-KONIEC PLIKU (meta/wersja 2026-11-17.3)
+KONIEC PLIKU (meta/wersja 2026-12-01.1)

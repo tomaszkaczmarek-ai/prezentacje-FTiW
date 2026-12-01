@@ -1,6 +1,6 @@
 # Wzorce: układy treści
 
-meta/wersja: **2026-11-17.3**
+meta/wersja: **2026-12-01.1**
 
 Boxy danych, tabele, pasek wskaźników i układy złożone. Tokeny są w pliku indeksu `prezentacje-v1.md`, elementy (atomy i molekuły) w `wzorce-elementy.md`, szkielet w `wzorce-szkielet.md`.
 
@@ -240,6 +240,76 @@ Kiedy: 4–6 sekcji tekstowych z nagłówkami, bez grafik i liczb (opis oferty, 
 
 Sekcja: szablon z „Sekcja tekstowa” (plik elementów).
 
+### Układ: Macierz alokacji
+
+Kiedy: ocena pozycji w skali 1–5 (np. niedoważenie–przeważenie klas aktywów, regionów, sektorów), w 1–3 grupach. Pola: tytuł karty (nazwa grupy, 1 linia), do 7 pozycji w karcie (nazwa i ocena 1–5), legenda (5 etykiet skali, każda do ok. 22 znaków, opcjonalna, gdy skala jest opisana w opisie), opis (źródło oceny, punkt odniesienia; do 2 linii). Ocena to rząd pięciu kropek: kropka na miejscu oceny ma kolor `[[skala/{ocena}]]`, pozostałe `[[linia/kropka-pusta]]`. Kolory skali są wyjątkiem od zamkniętej palety i występują tylko w kropkach (indeks, „Role kolorów”).
+
+Warianty:
+- **3 karty:** karty po 533 w rzędzie na całą szerokość, pod nimi legenda w jednym rzędzie i opis. Nazwa pozycji do ok. 20 znaków (1 linia).
+- **2 karty:** karty po 816, legenda i opis pod nimi. Nazwa pozycji do ok. 40 znaków.
+- **1 karta:** karta 816 po lewej, legenda (w kolumnie) i opis po prawej w kolumnie 816, oba wyśrodkowane w pionie względem siebie. Nazwa pozycji do ok. 40 znaków.
+
+Nazwa pozycji zawsze w jednej linii; dłuższą skróć i wpisz do raportu. Więcej niż 7 pozycji w grupie lub więcej niż 3 grupy: podziel na dwa slajdy tylko za zgodą użytkownika (zasada nadrzędna 4), do tego czasu najbliższy wariant i wpis do raportu. Wysokość karty z 7 pozycjami ok. 463 px; blok z legendą i opisem ok. 600 px, więc trzymaj go od góry (y=304). Przy mniejszej liczbie pozycji stosuj regułę wyrównania w pionie (sekcja „Odstępy i obszar treści”). Limit 200 elementów na slajd: 3 karty po 7 pozycji to ok. 185 elementów, nie dodawaj elementów ozdobnych.
+
+Warianty 2 i 3 karty (obszar treści):
+
+```html
+<div style="position:absolute;left:128px;top:304px;width:1664px;height:616px;display:flex;flex-direction:column;justify-content:{center albo flex-start};gap:32px">
+<div style="display:flex;flex-direction:row;gap:32px">{KARTY}</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-direction:row;align-items:center;gap:32px">{POZYCJE LEGENDY}</div>
+{OPIS}
+</div>
+</div>
+```
+
+Wariant 1 karta (obszar treści):
+
+```html
+<div style="position:absolute;left:128px;top:304px;width:1664px;height:616px;display:flex;flex-direction:column;justify-content:{center albo flex-start};gap:32px">
+<div style="display:flex;flex-direction:row;align-items:center;gap:32px">
+<div style="width:816px;display:flex;flex-direction:row">{KARTA}</div>
+<div style="width:816px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:16px">{POZYCJE LEGENDY}</div>
+{OPIS}
+</div>
+</div>
+</div>
+```
+
+Karta:
+
+```html
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:[[tlo/karta]];border-top:4px solid [[akcent/glowny]];border-radius:0 0 40px 40px;padding:32px 40px">
+<h3 style="font-size:30px;font-weight:700;line-height:1.2;color:[[tekst/tytul]]">{tytuł karty}</h3>
+<div style="display:flex;flex-direction:column">{POZYCJE}</div>
+</div>
+```
+
+Pozycja (pięć kropek w kolejności 1–5; kropka oceny ma kolor skali, pozostałe kolor pusty):
+
+```html
+<div style="display:flex;flex-direction:row;align-items:center;gap:12px;border-top:1px solid [[linia/karta]];padding:8px 0"><p style="flex:1;padding:0 4px 0 0;font-size:24px;line-height:1.35;color:[[tekst/podstawowy]]">{nazwa pozycji}</p>{KROPKA 1}{KROPKA 2}{KROPKA 3}{KROPKA 4}{KROPKA 5}</div>
+```
+
+Kropka:
+
+```html
+<div style="width:24px;height:24px;border-radius:12px;background:{[[skala/n]] albo [[linia/kropka-pusta]]}"></div>
+```
+
+Pozycja legendy (n od 1 do 5):
+
+```html
+<div style="display:flex;flex-direction:row;align-items:center;gap:8px"><div style="width:24px;height:24px;border-radius:12px;background:[[skala/n]]"></div><p style="font-size:24px;line-height:1.35;color:[[tekst/podstawowy]]">{etykieta n}</p></div>
+```
+
+Opis:
+
+```html
+<p style="font-size:24px;line-height:1.35;color:[[tekst/podstawowy]]">{opis}</p>
+```
+
 ---
 
-KONIEC PLIKU (meta/wersja 2026-11-17.3)
+KONIEC PLIKU (meta/wersja 2026-12-01.1)
