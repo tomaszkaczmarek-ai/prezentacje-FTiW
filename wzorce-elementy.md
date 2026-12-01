@@ -279,14 +279,14 @@ Kolumnę schematu układaj jako `display:flex;flex-direction:column;align-items:
 
 ### Mockup platformy
 
-Kiedy: zrzuty ekranu platformy pokazane na urządzeniu (telefon, laptop), z wyciętymi okienkami interfejsu i etykietami korzyści. Mockup to gotowa grafika z pliku projektowego (strona „Mockupy”, ramki „Mockup / N … – na {tło}”), eksportowana jako PNG 2x z przezroczystością. Na slajdzie wstawiasz ją jak grafikę w układach „Opis i grafika” lub „Grafiki z podpisem”, bez ramki, tła i przycinania. Mockupu nie składasz w HTML.
+Kiedy: zrzuty ekranu platformy pokazane na urządzeniu (telefon, laptop), z wyciętymi okienkami interfejsu i etykietami korzyści. Mockup to gotowa grafika z pliku projektowego (strona „Mockupy”, sekcja „Wzorzec – Mockup platformy”, ramki „Mockup / N … – na {tło}”, mockupy 1–5), eksportowana jako PNG 2x z przezroczystością. Na slajdzie wstawiasz ją jak grafikę w układach „Opis i grafika” lub „Grafiki z podpisem”, bez ramki, tła i przycinania. Mockupu nie składasz w HTML.
 
 **Wersje kolorystyczne (zasada główna).** Każdy mockup istnieje w trzech wersjach. Wersję wybierasz według tła, na którym leży mockup:
 
 | Wersja | Kiedy | Koło pod urządzeniem | Cień elementów |
 |---|---|---|---|
 | na jasne tło | tło białe lub złamana biel | akcent/glowny, krycie 18 % | #112E17, krycie 12 %, rozmycie 4, przesunięcie 1 w dół |
-| na zielone tło | tło ciemnozielone (tlo/tresc, tlo/okladka) | #F7FCF6, krycie 7 % | #0A1F0F, krycie 35 %, rozmycie 6, przesunięcie 2 w dół |
+| na zielone tło | tło ciemnozielone (tlo/tresc, tlo/okladka) | #284833, pełne, bez przezroczystości | #0A1F0F, krycie 35 %, rozmycie 6, przesunięcie 2 w dół |
 | na inne tło | każde inne tło (dowolny kolor, zdjęcie) | #284833, pełne, bez przezroczystości | #000000, krycie 18 %, rozmycie 6, przesunięcie 2 w dół |
 
 Cień jest efektem samego elementu (urządzenia, okienka, etykiety) i tylko odcina go od tła: mały promień, bez osobnego obiektu graficznego. Ramka mockupu nie ma tła ani wypełnienia. Poza kołem, urządzeniem, wyciętymi okienkami i etykietami korzyści w mockupie nie ma innych elementów.
