@@ -1,8 +1,8 @@
 # Design system prezentacji
 
-meta/wersja: **2026-12-01.4**
+meta/wersja: **2026-12-01.5**
 
-meta/zmiana: Logo Franklin Templeton i PZU Inwestycje jako PNG z przezroczystym tłem (franklin-templeton.png, pzu-inwestycje.png) zamiast SVG z osadzonym obrazem, który generator slajdów wycinał (puste kafle na ścianie logo); rozmiary na ścianie 164×79 i 187×70 według proporcji nowych plików. Wcześniej: Adresy plików zmienione z ds-assets na prezentacje-FTiW. Jaśniejsza zieleń slajdu treści: tlo/tresc #36613F (było #284833), smugi i winieta bez zmian. Nowy element „Mockup platformy” w pliku elementów: trzy wersje kolorystyczne mockupu wybierane według tła (na jasne, na zielone, na inne tło), cień jako efekt elementu, budowa telefonu, wyciętych okienek i etykiet korzyści. Wcześniej: Nowy wzorzec „Układ: Macierz alokacji” (rola Macierz ocen: 1–3 karty, do 7 pozycji w karcie, ocena w skali 1–5 jako jedna kolorowa kropka w rzędzie pięciu, legenda i opis pod kartami; jedna karta na całą szerokość). Nowe role kolorów skala/1–skala/5 i linia/kropka-pusta, jedyny wyjątek od zamkniętej palety, tylko w kropkach skali. Wcześniej: Logo Franklin Templeton: viewBox przycięty z góry i z dołu (usunięty szary pasek, resztka napisu z obrazu źródłowego, widoczny nad owalem), rozmiar na ścianie logo 168×79 zamiast 165×81. Sprawdzone na renderze: marginesy Quercus i Superfund były już przycięte. Wcześniej: Nowa sekcja „Raport końcowy” (odpowiedź po generowaniu: decyzje podjęte za użytkownika, tylko slajdy do poprawy, zdanie o pozostałych; bez konspektu i bez ocen „ok”). Wcześniej: Nowa sekcja „Ocena z perspektywy klienta” (po budowie, tylko dla slajdów wątpliwych: co mówi slajd, czy jest zrozumiały bez sąsiednich, jakie pytanie zada klient; wynik w raporcie). Nowa sekcja „Konspekt” (przed budową, tylko przy dzieleniu treści lub ogólnym briefie: tytuł i opis ok. 300 znaków na slajd, zatwierdzenie, rozbieżności w raporcie); akapit wprowadzający bez boxu. Wcześniej: Ściana logo: rozmiar logo dobierany optycznie (tabela w wzorcu, wysokie logo większe), przycięte marginesy w SVG Superfund i PZU. Wcześniej: Do biblioteki dodane logo Caspar (Asset Management i TFI, wersje dark i light) oraz folder logo-ftiw (logo FTiW poziome i pionowe, kolorowe i białe). Wcześniej: Z uwag w Figmie: liczby białe, Box Tekst z etykietą zwykłymi literami i wyrównanymi akapitami, Box z logo wyśrodkowany, Pasek wskaźników z liczbami na jednej linii, wzorzec Zamknięcie, reguły wyrównania do prawej i odstępów. Wcześniej: Przekładka z równą ciemną warstwą na zdjęciu (tlo/przekladka). Niepełny ostatni rząd boxów o tej samej szerokości i wyśrodkowany; Rząd z „+” bez opisów w źródle zostaje z małymi kartami. Wcześniej: Box z logo, Box Liczba szeroki (zamiast pasa przy jednej liczbie), Sekcje w dwóch kolumnach (rola Tekst opisowy), wyśrodkowany tekst w kartach diagramu cyklu, wykres jako obraz skalowany do obszaru. Wcześniej: Nowe wzorce: Diagram cyklu, Opis i grafika, Grafiki z podpisem (role Cykl, Opis i grafika, Grafiki z podpisem), cztery ikony strzałek. Przebudowa na system: zasady nadrzędne, katalog ról slajdów, procedura decyzyjna, pytania do użytkownika z opisem skutków, lista potrzebnych wzorców. Plik wzorców rozbity na trzy pliki (szkielet, układy, elementy). Wcześniej (2026-11-04.15): szablony odporne na model pudełkowy, rząd z operatorem „+”, ściana logo, przekładka, molekuły, szerokie boxy. Punkt powrotu: gałąź punkt-powrotu-2026-11-04-15.
+meta/zmiana: Wspólne zasady z grafikami social: kolory pomocnicze brąz #595246 i beż #D8D3CA dopuszczone wyłącznie w nowym Bloku terminu (role tlo/termin-cieple, tlo/termin-jasne, tekst/na-bezu); nowa molekuła Kapsuła osoby (lista osób bez opisu: prelegenci, goście, kontakty; etykieta nad kapsułą); nowe role slajdów Lista osób i Termin wydarzenia; ikony bez zmian (limonka). Wcześniej: Logo Franklin Templeton i PZU Inwestycje jako PNG z przezroczystym tłem (franklin-templeton.png, pzu-inwestycje.png) zamiast SVG z osadzonym obrazem, który generator slajdów wycinał (puste kafle na ścianie logo); rozmiary na ścianie 164×79 i 187×70 według proporcji nowych plików. Wcześniej: Adresy plików zmienione z ds-assets na prezentacje-FTiW. Jaśniejsza zieleń slajdu treści: tlo/tresc #36613F (było #284833), smugi i winieta bez zmian. Nowy element „Mockup platformy” w pliku elementów: trzy wersje kolorystyczne mockupu wybierane według tła (na jasne, na zielone, na inne tło), cień jako efekt elementu, budowa telefonu, wyciętych okienek i etykiet korzyści. Wcześniej: Nowy wzorzec „Układ: Macierz alokacji” (rola Macierz ocen: 1–3 karty, do 7 pozycji w karcie, ocena w skali 1–5 jako jedna kolorowa kropka w rzędzie pięciu, legenda i opis pod kartami; jedna karta na całą szerokość). Nowe role kolorów skala/1–skala/5 i linia/kropka-pusta, jedyny wyjątek od zamkniętej palety, tylko w kropkach skali. Wcześniej: Logo Franklin Templeton: viewBox przycięty z góry i z dołu (usunięty szary pasek, resztka napisu z obrazu źródłowego, widoczny nad owalem), rozmiar na ścianie logo 168×79 zamiast 165×81. Sprawdzone na renderze: marginesy Quercus i Superfund były już przycięte. Wcześniej: Nowa sekcja „Raport końcowy” (odpowiedź po generowaniu: decyzje podjęte za użytkownika, tylko slajdy do poprawy, zdanie o pozostałych; bez konspektu i bez ocen „ok”). Wcześniej: Nowa sekcja „Ocena z perspektywy klienta” (po budowie, tylko dla slajdów wątpliwych: co mówi slajd, czy jest zrozumiały bez sąsiednich, jakie pytanie zada klient; wynik w raporcie). Nowa sekcja „Konspekt” (przed budową, tylko przy dzieleniu treści lub ogólnym briefie: tytuł i opis ok. 300 znaków na slajd, zatwierdzenie, rozbieżności w raporcie); akapit wprowadzający bez boxu. Wcześniej: Ściana logo: rozmiar logo dobierany optycznie (tabela w wzorcu, wysokie logo większe), przycięte marginesy w SVG Superfund i PZU. Wcześniej: Do biblioteki dodane logo Caspar (Asset Management i TFI, wersje dark i light) oraz folder logo-ftiw (logo FTiW poziome i pionowe, kolorowe i białe). Wcześniej: Z uwag w Figmie: liczby białe, Box Tekst z etykietą zwykłymi literami i wyrównanymi akapitami, Box z logo wyśrodkowany, Pasek wskaźników z liczbami na jednej linii, wzorzec Zamknięcie, reguły wyrównania do prawej i odstępów. Wcześniej: Przekładka z równą ciemną warstwą na zdjęciu (tlo/przekladka). Niepełny ostatni rząd boxów o tej samej szerokości i wyśrodkowany; Rząd z „+” bez opisów w źródle zostaje z małymi kartami. Wcześniej: Box z logo, Box Liczba szeroki (zamiast pasa przy jednej liczbie), Sekcje w dwóch kolumnach (rola Tekst opisowy), wyśrodkowany tekst w kartach diagramu cyklu, wykres jako obraz skalowany do obszaru. Wcześniej: Nowe wzorce: Diagram cyklu, Opis i grafika, Grafiki z podpisem (role Cykl, Opis i grafika, Grafiki z podpisem), cztery ikony strzałek. Przebudowa na system: zasady nadrzędne, katalog ról slajdów, procedura decyzyjna, pytania do użytkownika z opisem skutków, lista potrzebnych wzorców. Plik wzorców rozbity na trzy pliki (szkielet, układy, elementy). Wcześniej (2026-11-04.15): szablony odporne na model pudełkowy, rząd z operatorem „+”, ściana logo, przekładka, molekuły, szerokie boxy. Punkt powrotu: gałąź punkt-powrotu-2026-11-04-15.
 
 Ten plik jest indeksem i jedynym źródłem zasad oraz tokenów wyglądu (kolory, wymiary, typografia, odstępy). Szablony HTML wzorców są w trzech plikach z sekcji „Pliki wzorców”. Wartości przepisuj dosłownie, niczego nie zaokrąglaj i nie dopisuj.
 
@@ -29,6 +29,8 @@ Każdy slajd źródła klasyfikujesz do jednej roli według sygnałów (liczba i
 | Tekst opisowy | 2–6 sekcji z nagłówkami i akapitami, bez grafik i liczb | 2–3 sekcje: Sekcja tekstowa w jednej kolumnie; 4–6: Układ: Sekcje w dwóch kolumnach | elementy, uklady |
 | Liczby kluczowe | 1–4 liczby z jednostką i opisem | Box Liczba w rzędzie; Pasek wskaźników tylko przy 2 lub więcej; jedna liczba obok innych boxów: Box Liczba szeroki | uklady |
 | Osoby | zdjęcia osób z imieniem, rolą i opisem | Karta osoby | elementy |
+| Lista osób | 2–4 osoby z imieniem i stanowiskiem, bez opisu (prelegenci, goście, kontakty) | Kapsuła osoby | elementy |
+| Termin wydarzenia | data i godzina wydarzenia (webinar, spotkanie, zaproszenie) | Blok terminu | elementy |
 | Porównanie | kryteria w wierszach, 2 opcje w kolumnach | Tabela porównawcza (z ikoną, jeśli kryteria mają ikony) | uklady |
 | Wyniki i skład | wykres lub seria okresów, lista składników, krótki opis | Tabela wyników, obraz wykresu ze źródła, Wiersz składnika | elementy, uklady |
 | Schemat i zależności | elementy połączone relacją (spółka matka–zależna, kroki, formuła A + B) | Karta wyśrodkowana + Łącznik pionowy; Rząd z „+” | elementy |
@@ -85,7 +87,7 @@ Na końcu jedno zdanie: „Pozostałe slajdy nie budzą moich zastrzeżeń.” P
 Pobierz je w kolejności potrzeby (pierwszy zawsze), każdy z kontrolą znacznika „KONIEC PLIKU (meta/wersja …)” na końcu; wszystkie mają tę samą wersję co indeks.
 
 - `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/wzorce-szkielet.md`: rama slajdu treści, nagłówek, stopka, źródło w stopce, stopka z pasem, okładka, przekładka. Potrzebny w każdej prezentacji.
-- `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/wzorce-elementy.md`: atomy (ikony, punktor, „+”, odznaka, karta szklana, ramka zdjęcia), kafelek logo, QR, sekcja tekstowa, portret, molekuły (karta osoby, ikona z opisem, box z logo, kolumna z ikoną i listą, ściana logo, wiersze, karta wyśrodkowana, łącznik), mockup platformy (wersje kolorystyczne).
+- `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/wzorce-elementy.md`: atomy (ikony, punktor, „+”, odznaka, karta szklana, ramka zdjęcia), kafelek logo, QR, sekcja tekstowa, portret, molekuły (karta osoby, kapsuła osoby, blok terminu, ikona z opisem, box z logo, kolumna z ikoną i listą, ściana logo, wiersze, karta wyśrodkowana, łącznik), mockup platformy (wersje kolorystyczne).
 - `https://raw.githubusercontent.com/tomaszkaczmarek-ai/prezentacje-FTiW/main/wzorce-uklady.md`: boxy danych (Liczba, Liczba szeroki, Tekst, Wyliczenie, Wykres, szerokie), tabele, pasek wskaźników, układy: Opis funduszu, Diagram cyklu, Opis i grafika, Grafiki z podpisem, Sekcje w dwóch kolumnach, Macierz alokacji.
 
 Pobieraj tylko te pliki, których wymagają role użyte w prezentacji (kolumna „Pliki” w tabeli ról). Ikony i logo partnerów: adresy w pliku elementów (foldery `ikony/` i `logo-partnerow/`).
@@ -99,7 +101,9 @@ Lista prowadzona przez właściciela systemu z raportów użytkowników. Dopóki
 
 ## Role kolorów
 
-W szablonach zastępuj `[[rola]]` wartością z tabeli. `[[rola@0]]` to ten sam kolor RGB z kryciem 0. Kolor jest dozwolony tylko, jeśli ma tu rolę. Nieużywane kolory marki: #447B3A, #595246, #D8D3CA, #2AABE2, #2A034E, #EC6608.
+W szablonach zastępuj `[[rola]]` wartością z tabeli. `[[rola@0]]` to ten sam kolor RGB z kryciem 0. Kolor jest dozwolony tylko, jeśli ma tu rolę. Nieużywane kolory marki: #447B3A, #2AABE2, #2A034E, #EC6608.
+
+**Kolory pomocnicze (brąz, beż).** Role tlo/termin-cieple, tlo/termin-jasne i tekst/na-bezu występują wyłącznie w Bloku terminu: najwyżej jeden blok na slajd, nigdy jako tło slajdu, tło karty danych, kolor tekstu na zieleni ani kolor linii. Zieleń i limonka pozostają kolorami dominującymi.
 
 | Rola | Wartość | Zastosowanie |
 |---|---|---|
@@ -119,6 +123,9 @@ W szablonach zastępuj `[[rola]]` wartością z tabeli. `[[rola@0]]` to ten sam 
 | tekst/tytul | #FFFFFF | tytuły |
 | tekst/na-limonce | #112E17 | tekst na limonkowym tle |
 | akcent/glowny | #C0D436 | akcent (limonka z logo) |
+| tlo/termin-cieple | #595246 | kolumna daty w Bloku terminu (kolor pomocniczy) |
+| tlo/termin-jasne | #D8D3CA | kolumna dnia i godziny w Bloku terminu (kolor pomocniczy) |
+| tekst/na-bezu | #112E17 | tekst i liczby na tle tlo/termin-jasne |
 | linia/tabela | rgba(192,212,54,0.35) | linie tabeli |
 | linia/karta | rgba(247,252,246,0.45) | linie w kartach |
 | linia/ramka-okladki | rgba(192,212,54,0.55) | ramka okładki |
@@ -155,6 +162,8 @@ Role skala/1–skala/5 to jedyny wyjątek od zamkniętej palety: używaj ich wy�
 | odstęp nagłówek–treść | 64 (treść zaczyna się w y=304; wyjątek: układ Opis funduszu ma własny odstęp 24) |
 | kafelek logo partnera | 360×112, promień 14 |
 | kafelek QR | 144×144, promień 12 |
+| kapsuła osoby | wysokość 180 (zdjęcie 160 + 8 + 8 + obwódka 2), promień 90, obwódka 2 |
+| blok terminu | promień 40, kolumna daty 1/4 szerokości |
 | portret w kółku | średnica 288 (zdjęcie 284 + ramka 2 px w kolorze akcent/glowny) |
 | promien/zdjecie | 24 (prostokątna ramka zdjęcia) |
 | linia/ramka-zdjecia | 2 (limonka) |
@@ -192,7 +201,7 @@ Cel: brak pustych połaci, brak nachodzenia elementów, takie same odstępy na k
 - **Standardowy odstęp między boxami i blokami: 32 px** (w pionie i w poziomie). Wewnątrz boxu 16 px między elementami, 12 px między pozycjami listy.
 - **Nagłówek:** stała wysokość 112 (y 128–240). Treść zaczyna się najwyżej w y=304 (odstęp od nagłówka min. 64).
 - **Obszar treści:** x 128–1792 (1664), y 304–920 (616). Poniżej, do y=964, wolny margines. W układach z paskiem wskaźników (od y=788) obszar kończy się 24 px nad paskiem.
-- **Liczby są białe.** Wszystkie liczby danych (Liczba, Liczba szeroki, Wyliczenie, Wykres, Pasek wskaźników) mają kolor tekst/tytul, bo wyróżnia je rozmiar. Limonka zostaje dla kresek, etykiet, ikon, odznak, „+”, „//” i numeru przekładki.
+- **Liczby są białe.** Wszystkie liczby danych (Liczba, Liczba szeroki, Wyliczenie, Wykres, Pasek wskaźników) mają kolor tekst/tytul, bo wyróżnia je rozmiar. Limonka zostaje dla kresek, etykiet, ikon, odznak, „+”, „//” i numeru przekładki. Wyjątek: w Bloku terminu liczby na beżu mają kolor tekst/na-bezu.
 - **Wyrównanie do prawej krawędzi.** Grafika lub wykres w prawej kolumnie kończy się na prawym marginesie (x=1792), tak samo jak tabela nad nią lub pod nią.
 - **Jednakowe odstępy między akapitami** w całym slajdzie (we wszystkich kolumnach i boxach); mniejszy odstęp wewnątrz sekcji (nagłówek–akapit), większy między sekcjami.
 - **Niepełny ostatni rząd boxów** (np. 5 kart jako 3 + 2) ma boxy o tej samej szerokości co rzędy wyżej i jest wyśrodkowany w poziomie. Nie rozciągaj go na całą szerokość.
@@ -228,4 +237,4 @@ W Claude Slides `width` i `height` obejmują padding i ramkę (potwierdzone na w
 
 ---
 
-KONIEC PLIKU (meta/wersja 2026-12-01.4)
+KONIEC PLIKU (meta/wersja 2026-12-01.5)

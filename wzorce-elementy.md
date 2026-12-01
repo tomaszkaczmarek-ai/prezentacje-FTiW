@@ -1,6 +1,6 @@
 # Wzorce: elementy (atomy i molekuły)
 
-meta/wersja: **2026-12-01.4**
+meta/wersja: **2026-12-01.5**
 
 Atomy i molekuły: ikony, punktor, odznaka, karta szklana, ramki zdjęć, karty, ściana logo, wiersze list i tabel. Tokeny są w pliku indeksu `prezentacje-v1.md`.
 
@@ -167,6 +167,43 @@ Kiedy: zarządzający, zespół, doradcy: 2–4 osoby obok siebie. Pola: zdjęci
 
 Pojemność (padding 40): w rzędzie po 3 osoby: imię i nazwisko do 26 znaków (1 linia), rola do 2 linii po 28 znaków, opis do 4 linii po 35 znaków (ok. 140 znaków). Po 2 osoby: imię i nazwisko do 40 znaków, rola do 2 linii po 45 znaków, opis do 4 linii po 60 znaków. Po 4 osoby: padding 32, zdjęcie 160 (156 + ramka 2 px, promień 80), imię i nazwisko do 19 znaków, rola do 2 linii po 20 znaków, opis do 4 linii po 25 znaków (ok. 100 znaków). Wysokość: 3 osoby ok. 546 px, 4 osoby ok. 510 px.
 
+### Kapsuła osoby
+
+Kiedy: lista osób bez opisu, tylko imię i stanowisko (prelegenci i goście wydarzenia, kontakty, opiekunowie): 2–4 osoby. Gdy osoba ma opis, użyj Karty osoby. Nie dla danych liczbowych. Pola: etykieta (PROWADZĄCY, GOŚĆ, KONTAKT; opcjonalna, nad kapsułą), zdjęcie (kwadrat), imię i nazwisko, stanowisko (do 2 linii). Kapsuły w rzędzie: `<div style="display:flex;flex-direction:row;gap:32px">`; 4 osoby w dwóch rzędach po 2 (odstęp 32). Szerokość jak boxy: 2 w rzędzie 816, 3 w rzędzie 533.
+
+```html
+<div style="flex:1;display:flex;flex-direction:column;gap:12px">
+<p style="font-size:24px;font-weight:600;letter-spacing:3px;text-transform:uppercase;line-height:1.3;color:[[akcent/glowny]]">{etykieta}</p>
+<div style="display:flex;flex-direction:row;align-items:center;gap:24px;background:[[tlo/kolumna-funduszu]];border:2px solid [[linia/tabela]];border-radius:90px;padding:8px 48px 8px 8px">
+<div style="flex:none;width:160px;height:160px;background:[[akcent/glowny]];border-radius:80px;display:flex;align-items:center;justify-content:center"><img src="{zdjęcie}" alt="{imię i nazwisko}" style="width:156px;height:156px;border-radius:78px;object-fit:cover"></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:8px">
+<p style="font-size:30px;font-weight:700;line-height:1.2;color:[[tekst/tytul]]">{imię i nazwisko}</p>
+<p style="font-size:24px;line-height:1.35;color:[[tekst/podstawowy]]">{stanowisko}</p>
+</div>
+</div>
+</div>
+```
+
+Pojemność: 2 w rzędzie: imię i nazwisko do 33 znaków, stanowisko 2 linie po 45 znaków. 3 w rzędzie: imię i nazwisko do 17 znaków w linii (dłuższe w 2 liniach), stanowisko 2 linie po 23 znaki. Wysokość kapsuły 180, z etykietą 223.
+
+### Blok terminu
+
+Kiedy: data i godzina wydarzenia (webinar, spotkanie, zaproszenie), jeden na slajd. Jedyne miejsce kolorów pomocniczych (brąz, beż). Pola: miesiąc, dzień, rok, dzień tygodnia (policz z kalendarza), godzina. Szerokość: obszar treści (1664) albo 2 boxy (816).
+
+```html
+<div style="display:flex;flex-direction:row">
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:[[tlo/termin-cieple]];border-radius:40px 0 0 40px;padding:32px 24px">
+<p style="font-size:24px;font-weight:600;letter-spacing:3px;text-transform:uppercase;line-height:1.3;color:[[tekst/tytul]]">{miesiąc}</p>
+<p style="font-size:96px;font-weight:700;line-height:1.1;color:[[tekst/tytul]]">{dzień}</p>
+<p style="font-size:26px;font-weight:700;line-height:1.25;color:[[tekst/tytul]]">{rok}</p>
+</div>
+<div style="flex:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:[[tlo/termin-jasne]];border-radius:0 40px 40px 0;padding:32px 24px">
+<p style="font-size:24px;font-weight:600;letter-spacing:3px;text-transform:uppercase;line-height:1.3;color:[[tekst/na-bezu]]">{dzień tygodnia}</p>
+<p style="font-size:96px;font-weight:700;line-height:1.1;color:[[tekst/na-bezu]]">{godzina}</p>
+</div>
+</div>
+```
+
 ### Ikona z opisem
 
 Kiedy: pojedyncza cecha, korzyść lub krok. Pola: ikona (z sekcji Atomy → Ikony, limonkowa), tytuł, opis.
@@ -301,4 +338,4 @@ Kolory #447B3A, #595246 i #1D1D1B występują tylko wewnątrz grafiki mockupu, n
 
 ---
 
-KONIEC PLIKU (meta/wersja 2026-12-01.4)
+KONIEC PLIKU (meta/wersja 2026-12-01.5)
