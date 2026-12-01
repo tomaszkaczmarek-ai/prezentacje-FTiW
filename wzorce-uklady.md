@@ -1,6 +1,6 @@
 # Wzorce: układy treści
 
-meta/wersja: **2026-12-01.1**
+meta/wersja: **2026-12-01.2**
 
 Boxy danych, tabele, pasek wskaźników i układy złożone. Tokeny są w pliku indeksu `prezentacje-v1.md`, elementy (atomy i molekuły) w `wzorce-elementy.md`, szkielet w `wzorce-szkielet.md`.
 
@@ -312,4 +312,4 @@ Opis:
 
 ---
 
-KONIEC PLIKU (meta/wersja 2026-12-01.1)
+KONIEC PLIKU (meta/wersja 2026-12-01.2)
